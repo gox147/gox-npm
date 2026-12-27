@@ -2,7 +2,7 @@
   "name": "@goxjs/goxjs",
   "version": "0.38.87",
   "description": "Gox — 用 Go 从零实现的 JavaScript 运行时（lexer → parser → 字节码 VM），单二进制零外部依赖",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/gox147/Gox.git"

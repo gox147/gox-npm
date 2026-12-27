@@ -24,3 +24,8 @@ bash scripts/fetch-mobile-libs.sh     # 校验 goxVersion + sha256 后拷贝
 
 - 版本必须与引擎一致（壳工程 ↔ 引擎错配是运行时才崩，编译期拦不住）。
 - 完整分发策略见 Gox 仓库的 `app/MOBILE-DISTRIBUTION.md`。
+
+## License
+
+[MIT-NC Non-Commercial License](https://github.com/14752222/Gox/blob/main/LICENSE)。
+仅限非商业使用；完整条款见随包附带的 `LICENSE` 文件。

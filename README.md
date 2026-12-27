@@ -262,7 +262,7 @@ Full docs and language examples: [GitHub repository](https://github.com/14752222
 
 ## License
 
-[MIT License](https://github.com/14752222/Gox/blob/main/LICENSE)
+[MIT-NC Non-Commercial License](https://github.com/14752222/Gox/blob/main/LICENSE) — non-commercial use only.
 
 ---
 
@@ -510,4 +510,4 @@ try {
 
 ### License
 
-[MIT License](https://github.com/14752222/Gox/blob/main/LICENSE)
+[MIT-NC Non-Commercial License](https://github.com/14752222/Gox/blob/main/LICENSE) — non-commercial use only.
